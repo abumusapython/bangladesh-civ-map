@@ -55,5 +55,3 @@ lib/
 
 - Upazila-level drill-down
 - More datasets: literacy, rainfall, crop output, garment factories
-- Turn-based mini game (grow cities, survive floods)
-# bangladesh-civ-map
